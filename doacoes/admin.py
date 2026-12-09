@@ -1,3 +1,4 @@
 from django.contrib import admin
+from .models import Hemocentro, Profissional, Doador, Agendamento, Triagem, Doacao, BolsaSangue
 
-# Register your models here.
+admin.site.register([Hemocentro, Profissional, Doador, Agendamento, Triagem, Doacao, BolsaSangue])
