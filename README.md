@@ -1,4 +1,4 @@
-# HemoConecta – Sistema de Gestão de Doações de Sangue (SGDS)
+# Sistema de Gestão de Doações de Sangue (SGDS)
 
 API REST desenvolvida com **Python, Django e Django REST Framework** para apoiar a rotina de um hemocentro: agendamento, triagem, doação, geração de bolsas de sangue e controle de estoque por tipo sanguíneo.
 
