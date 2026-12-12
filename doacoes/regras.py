@@ -1,7 +1,8 @@
 """Regras de negócio do SGDS.
 
 Os valores abaixo são parâmetros de demonstração baseados nas regras do
-Ministério da Saúde.
+Ministério da Saúde. Confira as normas vigentes antes de tratá-los como
+definitivos.
 """
 from datetime import timedelta
 
@@ -16,6 +17,8 @@ PESO_MINIMO_KG = 50  # RN04
 INTERVALO_DIAS = {"M": 60, "F": 90}  # RN01
 LIMITE_ANUAL = {"M": 4, "F": 3}  # RN02
 VALIDADE_BOLSA_DIAS = 35  # RN09 (prazo configurável)
+ESTOQUE_MINIMO = 5  # RN11: abaixo disso o estoque é "baixo" (valor de demonstração)
+ESTOQUE_CRITICO = 2  # RN11: até este valor o estoque é "crítico" (valor de demonstração)
 
 
 def calcular_idade(data_nascimento, referencia):
